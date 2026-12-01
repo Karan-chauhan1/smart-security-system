@@ -3,4 +3,3 @@ streamlit-webrtc>=0.47
 ultralytics>=8.3
 opencv-python-headless>=4.9
 av>=12
-opencv-python-headless
